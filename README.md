@@ -4,7 +4,7 @@ Windows 无线外设电量显示工具的便携分支，可在任务栏或托盘
 
 **当前版本：v3.0.6 · 基于原版 v2.1.27**
 
-[下载发布版](https://github.com/MiSe-DL/Octans-Portable/releases) · [反馈问题](https://github.com/MiSe-DL/Octans-Portable/issues) · [原版项目](https://github.com/s0ng1v/Octans) · [English](README_EN.md)
+[下载发布版](https://github.com/MiSe-DL/Octans-Portable/releases) · [反馈问题](https://github.com/MiSe-DL/Octans-Portable/issues) · [原版项目](https://github.com/s0ng1v/Octans)
 
 ## 与原版的主要区别
 
